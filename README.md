@@ -1,5 +1,4 @@
-# learning-ecosystem
-My first GitHub project
+
 # 🌱 Learning Ecosystem
 
 **My first GitHub project** — A space to learn, build, and share knowledge.
