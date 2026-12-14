@@ -1,6 +1,5 @@
 import java.util.ArrayList;
 import java.util.Scanner;
-
 public class LearningEcosystem {
 
     // Student class (Data Model)
